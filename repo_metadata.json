@@ -1,0 +1,159 @@
+{
+  "repository": "Foundations-of-Artificial-Intelligence-Concepts",
+  "start_date": "2025-06-01",
+  "end_date": "2025-06-30",
+  "total_days": 30,
+  "timezone": "+05:30",
+  "days": [
+    {
+      "day": 1,
+      "date": "2025-06-01",
+      "topic": "History of AI, Turing Test, Chinese Room & Rationality Foundations"
+    },
+    {
+      "day": 2,
+      "date": "2025-06-02",
+      "topic": "Intelligent Agents & PEAS Framework (Performance, Environment, Actuators, Sensors)"
+    },
+    {
+      "day": 3,
+      "date": "2025-06-03",
+      "topic": "Environment Properties & Agent Types (Reflex, Model, Goal, Utility-Based)"
+    },
+    {
+      "day": 4,
+      "date": "2025-06-04",
+      "topic": "Formulating State-Space Search Problems (8-Puzzle, Vacuum World, Missionaries)"
+    },
+    {
+      "day": 5,
+      "date": "2025-06-05",
+      "topic": "Uninformed Search - Breadth-First Search (BFS) & Uniform-Cost Search (UCS)"
+    },
+    {
+      "day": 6,
+      "date": "2025-06-06",
+      "topic": "Uninformed Search - Depth-First Search (DFS), Depth-Limited & Iterative Deepening (IDDFS)"
+    },
+    {
+      "day": 7,
+      "date": "2025-06-07",
+      "topic": "Informed Search - Greedy Best-First Search & Heuristic Functions"
+    },
+    {
+      "day": 8,
+      "date": "2025-06-08",
+      "topic": "A* Search Algorithm - Admissibility, Consistency & Manhattan/Euclidean Heuristics"
+    },
+    {
+      "day": 9,
+      "date": "2025-06-09",
+      "topic": "Local Search - Hill Climbing, Random Restarts & Simulated Annealing"
+    },
+    {
+      "day": 10,
+      "date": "2025-06-10",
+      "topic": "Local Beam Search & Intro to Genetic Algorithms in State Space"
+    },
+    {
+      "day": 11,
+      "date": "2025-06-11",
+      "topic": "Adversarial Search - Zero-Sum Games & Minimax Decision Algorithm"
+    },
+    {
+      "day": 12,
+      "date": "2025-06-12",
+      "topic": "Alpha-Beta Pruning - Cutting Game Tree Branching Factor ($O(b^{d/2})$)"
+    },
+    {
+      "day": 13,
+      "date": "2025-06-13",
+      "topic": "Stochastic Games - Expectiminimax & Monte Carlo Tree Search (MCTS) Intuition"
+    },
+    {
+      "day": 14,
+      "date": "2025-06-14",
+      "topic": "Constraint Satisfaction Problems (CSPs) - Map Coloring & N-Queens Formulation"
+    },
+    {
+      "day": 15,
+      "date": "2025-06-15",
+      "topic": "CSP Heuristics - MRV (Minimum Remaining Values), Degree & Least Constraining Value"
+    },
+    {
+      "day": 16,
+      "date": "2025-06-16",
+      "topic": "Constraint Propagation - Forward Checking & AC-3 Arc Consistency"
+    },
+    {
+      "day": 17,
+      "date": "2025-06-17",
+      "topic": "Knowledge-Based Agents - Wumpus World & Propositional Logic Syntax/Semantics"
+    },
+    {
+      "day": 18,
+      "date": "2025-06-18",
+      "topic": "Propositional Inference - Truth Table Enumeration, Modus Ponens & Resolution"
+    },
+    {
+      "day": 19,
+      "date": "2025-06-19",
+      "topic": "Forward Chaining vs. Backward Chaining in Rule-Based Expert Systems"
+    },
+    {
+      "day": 20,
+      "date": "2025-06-20",
+      "topic": "First-Order Logic (FOL) - Quantifiers, Predicates & Unification Basics"
+    },
+    {
+      "day": 21,
+      "date": "2025-06-21",
+      "topic": "Classical Planning - STRIPS Representation, Preconditions & Effects"
+    },
+    {
+      "day": 22,
+      "date": "2025-06-22",
+      "topic": "Partial-Order Planning & Means-Ends Analysis"
+    },
+    {
+      "day": 23,
+      "date": "2025-06-23",
+      "topic": "Acting Under Uncertainty - Axioms of Probability & Joint Distributions"
+    },
+    {
+      "day": 24,
+      "date": "2025-06-24",
+      "topic": "Bayes' Rule & Naive Bayes Classifier From Scratch for Text Filtering"
+    },
+    {
+      "day": 25,
+      "date": "2025-06-25",
+      "topic": "Bayesian Belief Networks - Conditional Independence & D-Separation"
+    },
+    {
+      "day": 26,
+      "date": "2025-06-26",
+      "topic": "Exact & Approximate Inference in Bayesian Networks (Prior/Rejection Sampling)"
+    },
+    {
+      "day": 27,
+      "date": "2025-06-27",
+      "topic": "Temporal Models - Markov Assumption, Hidden Markov Models (HMM) & Viterbi Basics"
+    },
+    {
+      "day": 28,
+      "date": "2025-06-28",
+      "topic": "Decision Theory - Expected Utility, Value of Information & Decision Trees"
+    },
+    {
+      "day": 29,
+      "date": "2025-06-29",
+      "topic": "Reinforcement Learning Intuition - Gridworld MDP, Rewards & Value Iteration"
+    },
+    {
+      "day": 30,
+      "date": "2025-06-30",
+      "topic": "Capstone - A* Grid Navigator & Minimax Tic-Tac-Toe AI Agent Suite"
+    }
+  ]
+}
