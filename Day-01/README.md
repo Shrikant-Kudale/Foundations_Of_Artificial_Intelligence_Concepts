@@ -106,3 +106,5 @@ if __name__ == "__main__":
 From inside this folder run `python ai_agent.py` (Python 3.8+, standard library only). Read the code and trace the walkthrough by hand first, then compare with the program output.
 
 > Revision note (2025-06-01): Added a reminder to trace the example by hand before running it.
+
+> Revision note (2025-06-01): Clarified the complexity discussion.
