@@ -1,0 +1,12 @@
+{
+  "day": 1,
+  "date": "2025-06-01",
+  "topic": "History of AI, Turing Test, Chinese Room & Rationality Foundations",
+  "commit_messages": [
+    "Add Day-01 AI history notes and definitions",
+    "Implement rulebook-based Chinese Room responder",
+    "Add toy Turing-test judge simulation",
+    "Add expected-performance rational agent",
+    "Polish Day-01 README with rationality formula"
+  ]
+}
