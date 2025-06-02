@@ -1,0 +1,12 @@
+{
+  "day": 2,
+  "date": "2025-06-02",
+  "topic": "Intelligent Agents & PEAS Framework (Performance, Environment, Actuators, Sensors)",
+  "commit_messages": [
+    "Add Day-02 agent and PEAS concept notes",
+    "Create PEAS dataclass with taxi and vacuum examples",
+    "Implement two-room vacuum environment",
+    "Add reflex vacuum agent and run loop",
+    "Document performance measure formula in README"
+  ]
+}
