@@ -118,3 +118,5 @@ From inside this folder run `python ai_agent.py` (Python 3.8+, standard library 
 > Revision note (2025-06-02): Noted a few edge cases worth testing.
 
 > Revision note (2025-06-02): Reviewed the walkthrough and tightened the wording.
+
+> Revision note (2025-06-02): Added a reminder to trace the example by hand before running it.
