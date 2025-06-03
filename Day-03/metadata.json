@@ -1,0 +1,12 @@
+{
+  "day": 3,
+  "date": "2025-06-03",
+  "topic": "Environment Properties & Agent Types (Reflex, Model, Goal, Utility-Based)",
+  "commit_messages": [
+    "Add Day-03 environment property checklist",
+    "Implement corridor environment with dirt",
+    "Add simple reflex and model-based agents",
+    "Add goal-based and utility-based agents",
+    "Document agent type comparison"
+  ]
+}
