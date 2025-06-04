@@ -1,0 +1,12 @@
+{
+  "day": 4,
+  "date": "2025-06-04",
+  "topic": "Formulating State-Space Search Problems (8-Puzzle, Vacuum World, Missionaries)",
+  "commit_messages": [
+    "Add Day-04 problem formulation notes",
+    "Implement abstract Problem base class",
+    "Formulate Missionaries and Cannibals states and actions",
+    "Add reachable state enumeration with deque",
+    "Add 8-puzzle and vacuum world state counts"
+  ]
+}
