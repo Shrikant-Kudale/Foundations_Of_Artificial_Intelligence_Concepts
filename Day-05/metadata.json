@@ -1,0 +1,12 @@
+{
+  "day": 5,
+  "date": "2025-06-05",
+  "topic": "Uninformed Search - Breadth-First Search (BFS) & Uniform-Cost Search (UCS)",
+  "commit_messages": [
+    "Add Day-05 BFS and UCS theory notes",
+    "Create weighted Romania road graph",
+    "Implement breadth-first search with deque",
+    "Implement uniform-cost search with heapq",
+    "Compare BFS and UCS path costs in README"
+  ]
+}
