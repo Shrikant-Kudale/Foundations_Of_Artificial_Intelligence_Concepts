@@ -104,3 +104,5 @@ From inside this folder run `python ai_agent.py` (Python 3.8+, standard library 
 > Revision note (2025-06-06): Double-checked the formulas against textbook notation.
 
 > Revision note (2025-06-06): Noted a few edge cases worth testing.
+
+> Revision note (2025-06-06): Reviewed the walkthrough and tightened the wording.
