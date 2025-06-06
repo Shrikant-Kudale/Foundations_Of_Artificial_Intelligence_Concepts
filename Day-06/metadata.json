@@ -1,0 +1,12 @@
+{
+  "day": 6,
+  "date": "2025-06-06",
+  "topic": "Uninformed Search - Depth-First Search (DFS), Depth-Limited & Iterative Deepening (IDDFS)",
+  "commit_messages": [
+    "Add Day-06 DFS and IDDFS theory notes",
+    "Implement recursive depth-first search",
+    "Implement depth-limited search with cutoff signal",
+    "Implement iterative deepening driver",
+    "Add IDDFS node count analysis to README"
+  ]
+}
