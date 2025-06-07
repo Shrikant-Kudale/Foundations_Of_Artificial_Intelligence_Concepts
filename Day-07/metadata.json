@@ -1,0 +1,12 @@
+{
+  "day": 7,
+  "date": "2025-06-07",
+  "topic": "Informed Search - Greedy Best-First Search & Heuristic Functions",
+  "commit_messages": [
+    "Add Day-07 heuristic function notes",
+    "Add straight-line distance heuristic table",
+    "Implement greedy best-first search with heapq",
+    "Add optimal cost comparison via Dijkstra",
+    "Explain greedy vs optimal in README walkthrough"
+  ]
+}
