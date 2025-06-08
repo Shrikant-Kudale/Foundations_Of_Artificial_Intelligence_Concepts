@@ -1,0 +1,12 @@
+{
+  "day": 8,
+  "date": "2025-06-08",
+  "topic": "A* Search Algorithm - Admissibility, Consistency & Manhattan/Euclidean Heuristics",
+  "commit_messages": [
+    "Add Day-08 A-star theory and admissibility notes",
+    "Build grid maze and neighbor generator",
+    "Implement A-star with pluggable heuristics",
+    "Add consistency check across grid edges",
+    "Compare expansions for Manhattan, Euclidean and zero heuristics"
+  ]
+}
