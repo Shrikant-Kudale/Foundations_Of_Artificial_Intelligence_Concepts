@@ -1,0 +1,12 @@
+{
+  "day": 9,
+  "date": "2025-06-09",
+  "topic": "Local Search - Hill Climbing, Random Restarts & Simulated Annealing",
+  "commit_messages": [
+    "Add Day-09 local search theory notes",
+    "Define multi-peak objective landscape",
+    "Implement hill climbing with step neighbors",
+    "Add random-restart wrapper",
+    "Implement simulated annealing with cooling schedule"
+  ]
+}
