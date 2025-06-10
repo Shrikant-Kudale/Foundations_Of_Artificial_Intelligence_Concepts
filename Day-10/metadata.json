@@ -1,0 +1,12 @@
+{
+  "day": 10,
+  "date": "2025-06-10",
+  "topic": "Local Beam Search & Intro to Genetic Algorithms in State Space",
+  "commit_messages": [
+    "Add Day-10 beam search and GA theory notes",
+    "Implement 8-queens fitness and neighbor generation",
+    "Implement local beam search",
+    "Implement genetic algorithm with crossover and mutation",
+    "Document selection, crossover and mutation example"
+  ]
+}
