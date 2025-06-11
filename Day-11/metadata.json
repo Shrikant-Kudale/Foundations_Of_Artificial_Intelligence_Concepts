@@ -1,0 +1,12 @@
+{
+  "day": 11,
+  "date": "2025-06-11",
+  "topic": "Adversarial Search - Zero-Sum Games & Minimax Decision Algorithm",
+  "commit_messages": [
+    "Add Day-11 zero-sum game and minimax notes",
+    "Define game tree and utility table",
+    "Implement recursive minimax value",
+    "Add minimax decision for root move",
+    "Document 3-ply minimax walkthrough"
+  ]
+}
