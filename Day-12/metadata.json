@@ -1,0 +1,12 @@
+{
+  "day": 12,
+  "date": "2025-06-12",
+  "topic": "Alpha-Beta Pruning - Cutting Game Tree Branching Factor ($O(b^{d/2})$)",
+  "commit_messages": [
+    "Add Day-12 alpha-beta pruning theory notes",
+    "Implement random game tree generator",
+    "Add plain minimax with node counter",
+    "Implement alpha-beta pruning",
+    "Add node count comparison and complexity formula"
+  ]
+}
