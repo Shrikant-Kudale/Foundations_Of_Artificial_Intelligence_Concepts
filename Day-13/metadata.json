@@ -1,0 +1,12 @@
+{
+  "day": 13,
+  "date": "2025-06-13",
+  "topic": "Stochastic Games - Expectiminimax & Monte Carlo Tree Search (MCTS) Intuition",
+  "commit_messages": [
+    "Add Day-13 stochastic game and MCTS notes",
+    "Implement expectiminimax over max, min and chance nodes",
+    "Add Nim random play-out simulator",
+    "Implement UCB1 bandit root move selection",
+    "Document UCB1 formula and Nim example"
+  ]
+}
