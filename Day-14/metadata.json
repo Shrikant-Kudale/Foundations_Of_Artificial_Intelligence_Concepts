@@ -1,0 +1,12 @@
+{
+  "day": 14,
+  "date": "2025-06-14",
+  "topic": "Constraint Satisfaction Problems (CSPs) - Map Coloring & N-Queens Formulation",
+  "commit_messages": [
+    "Add Day-14 CSP formulation notes",
+    "Implement generic CSP container",
+    "Implement backtracking search",
+    "Add Australia map colouring constraints",
+    "Add N-Queens constraint formulation"
+  ]
+}
