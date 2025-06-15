@@ -1,0 +1,12 @@
+{
+  "day": 15,
+  "date": "2025-06-15",
+  "topic": "CSP Heuristics - MRV (Minimum Remaining Values), Degree & Least Constraining Value",
+  "commit_messages": [
+    "Add Day-15 CSP heuristic notes",
+    "Implement legal value computation",
+    "Add MRV and degree variable selection",
+    "Add least constraining value ordering",
+    "Compare heuristic and naive recursive call counts"
+  ]
+}
