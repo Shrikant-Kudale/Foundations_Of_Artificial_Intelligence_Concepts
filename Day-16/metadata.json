@@ -1,0 +1,12 @@
+{
+  "day": 16,
+  "date": "2025-06-16",
+  "topic": "Constraint Propagation - Forward Checking & AC-3 Arc Consistency",
+  "commit_messages": [
+    "Add Day-16 constraint propagation notes",
+    "Implement REVISE for inequality constraints",
+    "Implement AC-3 queue algorithm",
+    "Add forward checking with domain snapshots",
+    "Combine MRV, forward checking and backtracking"
+  ]
+}
