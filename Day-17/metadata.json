@@ -1,0 +1,12 @@
+{
+  "day": 17,
+  "date": "2025-06-17",
+  "topic": "Knowledge-Based Agents - Wumpus World & Propositional Logic Syntax/Semantics",
+  "commit_messages": [
+    "Add Day-17 knowledge-based agent notes",
+    "Define propositional sentence data structure",
+    "Implement truth evaluation for connectives",
+    "Encode Wumpus World breeze rules",
+    "Count models of the knowledge base"
+  ]
+}
