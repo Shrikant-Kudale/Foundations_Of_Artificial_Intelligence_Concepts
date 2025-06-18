@@ -1,0 +1,12 @@
+{
+  "day": 18,
+  "date": "2025-06-18",
+  "topic": "Propositional Inference - Truth Table Enumeration, Modus Ponens & Resolution",
+  "commit_messages": [
+    "Add Day-18 propositional inference notes",
+    "Implement truth-table entailment check",
+    "Add Modus Ponens forward closure",
+    "Implement clause resolution with frozensets",
+    "Document refutation proof example"
+  ]
+}
