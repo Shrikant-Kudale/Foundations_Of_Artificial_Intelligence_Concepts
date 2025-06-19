@@ -1,0 +1,12 @@
+{
+  "day": 19,
+  "date": "2025-06-19",
+  "topic": "Forward Chaining vs. Backward Chaining in Rule-Based Expert Systems",
+  "commit_messages": [
+    "Add Day-19 chaining and expert system notes",
+    "Encode animal identification rule base",
+    "Implement forward chaining with trace",
+    "Implement backward chaining with cycle guard",
+    "Compare data-driven and goal-driven reasoning"
+  ]
+}
