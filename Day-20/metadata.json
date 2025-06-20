@@ -1,0 +1,12 @@
+{
+  "day": 20,
+  "date": "2025-06-20",
+  "topic": "First-Order Logic (FOL) - Quantifiers, Predicates & Unification Basics",
+  "commit_messages": [
+    "Add Day-20 first-order logic notes",
+    "Implement quantifiers over a finite domain",
+    "Implement recursive unification",
+    "Add occurs check and substitution application",
+    "Document unification worked example"
+  ]
+}
