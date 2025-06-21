@@ -1,0 +1,12 @@
+{
+  "day": 21,
+  "date": "2025-06-21",
+  "topic": "Classical Planning - STRIPS Representation, Preconditions & Effects",
+  "commit_messages": [
+    "Add Day-21 STRIPS planning notes",
+    "Define immutable STRIPS action class",
+    "Ground move, pick and drop actions",
+    "Implement breadth-first progression planner",
+    "Document robot box delivery plan"
+  ]
+}
