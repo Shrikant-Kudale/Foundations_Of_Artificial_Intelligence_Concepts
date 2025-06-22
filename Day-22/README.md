@@ -120,3 +120,5 @@ From inside this folder run `python ai_agent.py` (Python 3.8+, standard library 
 > Revision note (2025-06-22): Clarified the complexity discussion.
 
 > Revision note (2025-06-22): Double-checked the formulas against textbook notation.
+
+> Revision note (2025-06-22): Noted a few edge cases worth testing.
