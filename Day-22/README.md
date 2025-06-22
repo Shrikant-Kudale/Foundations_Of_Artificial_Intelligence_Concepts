@@ -110,3 +110,5 @@ Dictionaries map action names to (preconditions, adds, deletes); `set.intersecti
 From inside this folder run `python ai_agent.py` (Python 3.8+, standard library only). Read the code and trace the walkthrough by hand first, then compare with the program output.
 
 > Revision note (2025-06-22): Double-checked the formulas against textbook notation.
+
+> Revision note (2025-06-22): Noted a few edge cases worth testing.
