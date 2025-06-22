@@ -1,0 +1,12 @@
+{
+  "day": 22,
+  "date": "2025-06-22",
+  "topic": "Partial-Order Planning & Means-Ends Analysis",
+  "commit_messages": [
+    "Add Day-22 partial-order planning notes",
+    "Define breakfast domain actions",
+    "Implement means-ends analysis recursion",
+    "Extract causal-link ordering constraints",
+    "Group plan steps into parallel layers"
+  ]
+}
