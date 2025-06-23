@@ -1,0 +1,12 @@
+{
+  "day": 23,
+  "date": "2025-06-23",
+  "topic": "Acting Under Uncertainty - Axioms of Probability & Joint Distributions",
+  "commit_messages": [
+    "Add Day-23 probability axioms notes",
+    "Define dentist full joint distribution",
+    "Implement marginal probability by summing worlds",
+    "Add conditional probability query",
+    "Verify axioms and inclusion-exclusion"
+  ]
+}
