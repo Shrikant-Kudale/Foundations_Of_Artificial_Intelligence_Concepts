@@ -1,0 +1,12 @@
+{
+  "day": 24,
+  "date": "2025-06-24",
+  "topic": "Bayes' Rule & Naive Bayes Classifier From Scratch for Text Filtering",
+  "commit_messages": [
+    "Add Day-24 Bayes rule and Naive Bayes notes",
+    "Implement word and class counting",
+    "Add Laplace smoothed log likelihoods",
+    "Implement posterior prediction with softmax normalisation",
+    "Document spam filter worked example"
+  ]
+}
