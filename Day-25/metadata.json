@@ -1,0 +1,12 @@
+{
+  "day": 25,
+  "date": "2025-06-25",
+  "topic": "Bayesian Belief Networks - Conditional Independence & D-Separation",
+  "commit_messages": [
+    "Add Day-25 Bayesian network and d-separation notes",
+    "Encode burglary network as parent dictionary",
+    "Implement ancestral set computation",
+    "Implement moral graph d-separation test",
+    "Document independence queries and explaining away"
+  ]
+}
