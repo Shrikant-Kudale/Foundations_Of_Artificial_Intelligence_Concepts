@@ -1,0 +1,12 @@
+{
+  "day": 26,
+  "date": "2025-06-26",
+  "topic": "Exact & Approximate Inference in Bayesian Networks (Prior/Rejection Sampling)",
+  "commit_messages": [
+    "Add Day-26 Bayesian network inference notes",
+    "Encode burglary network CPTs",
+    "Implement exact inference by enumeration",
+    "Implement prior sampling",
+    "Implement rejection sampling and compare estimates"
+  ]
+}
