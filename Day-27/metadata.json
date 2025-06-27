@@ -1,0 +1,12 @@
+{
+  "day": 27,
+  "date": "2025-06-27",
+  "topic": "Temporal Models - Markov Assumption, Hidden Markov Models (HMM) & Viterbi Basics",
+  "commit_messages": [
+    "Add Day-27 temporal model and HMM notes",
+    "Define umbrella world transition and sensor tables",
+    "Implement forward filtering with normalisation",
+    "Implement Viterbi with back-pointers",
+    "Document filtering and Viterbi example"
+  ]
+}
