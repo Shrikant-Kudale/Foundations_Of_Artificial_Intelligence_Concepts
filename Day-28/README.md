@@ -97,3 +97,5 @@ Recursive tuple trees evaluate with `isinstance`; dictionaries of actions use `m
 From inside this folder run `python ai_agent.py` (Python 3.8+, standard library only). Read the code and trace the walkthrough by hand first, then compare with the program output.
 
 > Revision note (2025-06-28): Double-checked the formulas against textbook notation.
+
+> Revision note (2025-06-28): Noted a few edge cases worth testing.
