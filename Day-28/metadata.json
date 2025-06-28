@@ -1,0 +1,12 @@
+{
+  "day": 28,
+  "date": "2025-06-28",
+  "topic": "Decision Theory - Expected Utility, Value of Information & Decision Trees",
+  "commit_messages": [
+    "Add Day-28 decision theory notes",
+    "Implement recursive decision tree evaluator",
+    "Build oil drilling tree with Bayes posteriors",
+    "Compute value of perfect information",
+    "Document test versus no-test comparison"
+  ]
+}
