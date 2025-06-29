@@ -1,0 +1,12 @@
+{
+  "day": 29,
+  "date": "2025-06-29",
+  "topic": "Reinforcement Learning Intuition - Gridworld MDP, Rewards & Value Iteration",
+  "commit_messages": [
+    "Add Day-29 MDP and value iteration notes",
+    "Define 4x3 gridworld states and noisy transitions",
+    "Implement Bellman Q-value computation",
+    "Implement value iteration with convergence threshold",
+    "Extract and display the greedy policy"
+  ]
+}
