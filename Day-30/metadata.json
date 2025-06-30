@@ -1,0 +1,12 @@
+{
+  "day": 30,
+  "date": "2025-06-30",
+  "topic": "Capstone - A* Grid Navigator & Minimax Tic-Tac-Toe AI Agent Suite",
+  "commit_messages": [
+    "Add Day-30 capstone overview and summary",
+    "Implement A-star maze navigator",
+    "Implement tic-tac-toe winner detection",
+    "Add alpha-beta minimax and best move selection",
+    "Add AI self-play demo and final README review"
+  ]
+}
