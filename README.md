@@ -14,7 +14,6 @@ Bayesian networks, temporal models, decision theory and reinforcement-learning b
 Day-XX/
   README.md       concept guide, formulas, walkthrough, code listing, exercises
   ai_agent.py     the algorithm (run it yourself: python ai_agent.py)
-  metadata.json   day, date, topic and five suggested commit messages
 ```
 
 ## Curriculum
