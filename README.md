@@ -55,16 +55,6 @@ Day-XX/
 Python 3.8 or newer. Only the standard library is used: `heapq`, `collections`, `itertools`,
 `random`, `math`, plus `dataclasses`, `copy` and `json`.
 
-## Optional: backdated commit pipeline
-`backdate_commit_pipeline.py` is an interactive helper that turns this folder into a Git repository with
-a commit history spread across 2025-06-01 to 2025-06-30. It asks for your empty GitHub repository URL
-and a minimum and maximum number of commits per day, creates the commits with daytime timestamps in
-the +05:30 time zone, and only pushes after you confirm.
-
-```
-python backdate_commit_pipeline.py
-```
-Note: backdated commits carry artificial dates. Use the pipeline for personal organisation or practice,
 and be open about it if you share the repository with others.
 
 ## Suggested study routine
